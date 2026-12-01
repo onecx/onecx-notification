@@ -10,6 +10,6 @@ dependencies:
   version: 0.0.0-rc.57
 - name: onecx-notification-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 0.1.0-rc.33
-digest: sha256:5d7e7d197489487ec1faa7c06be48ffabafcf7972be9d5ff0345af59f24107e7
-generated: "2026-11-30T17:30:14.921655179Z"
+  version: 0.1.0-rc.34
+digest: sha256:d9bf87e1a75c3a6975d84c042429b399c667ce9551f88dcda1b74a450c3e0f2e
+generated: "2026-12-01T07:03:56.708159661Z"
