@@ -7,9 +7,9 @@ dependencies:
   version: 0.0.0-rc.65
 - name: onecx-notification-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.63
+  version: 0.0.0-rc.64
 - name: onecx-notification-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.1.0-rc.35
-digest: sha256:eb6ce654ac7f0a8eb113b1d1c83e1788e533215ea0ce9b118e3e70d42631bc32
-generated: "2026-12-11T15:38:17.126374388Z"
+digest: sha256:0e80e9301f158ce48ea14f84b6ccb1680c2140a2ab871447146e509337255535
+generated: "2026-12-11T15:50:08.950319718Z"
